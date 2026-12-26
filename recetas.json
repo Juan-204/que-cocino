@@ -1,0 +1,293 @@
+{
+"ingredientes": [
+{"id":"huevo","n":"Huevos","g":"Carnes y huevos","s":["huevo"]},
+{"id":"pollo","n":"Pollo","g":"Carnes y huevos","s":["pechuga","muslo","presas","gallina","contramuslo"]},
+{"id":"carne_res","n":"Carne de res","g":"Carnes y huevos","s":["bistec","sobrebarriga","posta","falda","lomo"]},
+{"id":"carne_molida","n":"Carne molida","g":"Carnes y huevos","s":["molida"]},
+{"id":"costilla_res","n":"Costilla de res","g":"Carnes y huevos","s":["costilla"]},
+{"id":"cerdo","n":"Carne de cerdo","g":"Carnes y huevos","s":["chuleta","lomo de cerdo","marrano"]},
+{"id":"costilla_cerdo","n":"Costilla de cerdo","g":"Carnes y huevos","s":["costilla"]},
+{"id":"tocino","n":"Tocino","g":"Carnes y huevos","s":["tocineta","beicon","bacon"]},
+{"id":"chorizo","n":"Chorizo","g":"Carnes y huevos","s":[]},
+{"id":"salchicha","n":"Salchichas","g":"Carnes y huevos","s":["salchicha"]},
+{"id":"jamon","n":"Jamón","g":"Carnes y huevos","s":["jamon"]},
+{"id":"pescado","n":"Pescado","g":"Pescados y mar","s":["tilapia","mojarra","bagre","merluza","filete","trucha"]},
+{"id":"atun","n":"Atún en lata","g":"Pescados y mar","s":["atun"]},
+{"id":"camarones","n":"Camarones","g":"Pescados y mar","s":["camaron","langostinos"]},
+{"id":"leche","n":"Leche","g":"Lácteos","s":["deslactosada","leche entera"],"lac":1},
+{"id":"queso","n":"Queso campesino o costeño","g":"Lácteos","s":["queso","cuajada","quesito"],"lac":1},
+{"id":"mozzarella","n":"Queso mozzarella","g":"Lácteos","s":["queso","doble crema"],"lac":1},
+{"id":"parmesano","n":"Queso parmesano","g":"Lácteos","s":["queso"],"lac":1},
+{"id":"mantequilla","n":"Mantequilla","g":"Lácteos","s":["margarina"],"lac":1},
+{"id":"crema","n":"Crema de leche","g":"Lácteos","s":["crema"],"lac":1},
+{"id":"tomate","n":"Tomate","g":"Verduras","s":["tomate chonto","tomate milano"]},
+{"id":"cebolla","n":"Cebolla cabezona","g":"Verduras","s":["cebolla blanca","cebolla roja","cebolla morada"]},
+{"id":"cebolla_larga","n":"Cebolla larga","g":"Verduras","s":["cebolla de rama","cebolla junca","cebollin"]},
+{"id":"ajo","n":"Ajo","g":"Verduras","s":[]},
+{"id":"pimenton","n":"Pimentón","g":"Verduras","s":["pimiento","pimenton rojo"]},
+{"id":"zanahoria","n":"Zanahoria","g":"Verduras","s":[]},
+{"id":"habichuela","n":"Habichuela","g":"Verduras","s":["judia verde","ejote","vainita"]},
+{"id":"arveja","n":"Arveja","g":"Verduras","s":["guisante","alverja"]},
+{"id":"mazorca","n":"Mazorca o maíz tierno","g":"Verduras","s":["choclo","elote","maiz"]},
+{"id":"ahuyama","n":"Ahuyama","g":"Verduras","s":["calabaza","zapallo"]},
+{"id":"espinaca","n":"Espinaca","g":"Verduras","s":[]},
+{"id":"lechuga","n":"Lechuga","g":"Verduras","s":[]},
+{"id":"pepino","n":"Pepino","g":"Verduras","s":["cohombro"]},
+{"id":"repollo","n":"Repollo","g":"Verduras","s":["col"]},
+{"id":"brocoli","n":"Brócoli","g":"Verduras","s":["brocoli"]},
+{"id":"champinones","n":"Champiñones","g":"Verduras","s":["champinon","hongos"]},
+{"id":"aguacate","n":"Aguacate","g":"Verduras","s":["palta"]},
+{"id":"limon","n":"Limón","g":"Verduras","s":["limon"]},
+{"id":"cilantro","n":"Cilantro","g":"Hierbas","s":[]},
+{"id":"guascas","n":"Guascas","g":"Hierbas","s":[]},
+{"id":"perejil","n":"Perejil","g":"Hierbas","s":[]},
+{"id":"apio","n":"Apio","g":"Hierbas","s":[]},
+{"id":"papa","n":"Papa pastusa o sabanera","g":"Papas y plátanos","s":["papa"]},
+{"id":"papa_criolla","n":"Papa criolla","g":"Papas y plátanos","s":["papa amarilla"]},
+{"id":"yuca","n":"Yuca","g":"Papas y plátanos","s":["mandioca"]},
+{"id":"platano_verde","n":"Plátano verde","g":"Papas y plátanos","s":["platano"]},
+{"id":"platano_maduro","n":"Plátano maduro","g":"Papas y plátanos","s":["platano","maduro"]},
+{"id":"banano","n":"Banano","g":"Frutas","s":["guineo","banana"]},
+{"id":"arroz","n":"Arroz","g":"Granos y harinas","s":[]},
+{"id":"pasta","n":"Pasta","g":"Granos y harinas","s":["espagueti","spaghetti","macarrones","fideos","conchitas"]},
+{"id":"harina_maiz","n":"Harina de maíz precocida","g":"Granos y harinas","s":["harina pan","arepa","masarepa"]},
+{"id":"harina_trigo","n":"Harina de trigo","g":"Granos y harinas","s":[]},
+{"id":"avena","n":"Avena en hojuelas","g":"Granos y harinas","s":["avena"]},
+{"id":"pan","n":"Pan","g":"Granos y harinas","s":["pan tajado","mogolla","pan de hamburguesa"]},
+{"id":"frijol","n":"Fríjol rojo","g":"Granos y harinas","s":["frijoles","frisoles","cargamanto"]},
+{"id":"lenteja","n":"Lentejas","g":"Granos y harinas","s":["lenteja"]},
+{"id":"garbanzo","n":"Garbanzos","g":"Granos y harinas","s":["garbanzo"]},
+{"id":"salsa_tomate","n":"Salsa de tomate","g":"Salsas y enlatados","s":["ketchup"]},
+{"id":"mayonesa","n":"Mayonesa","g":"Salsas y enlatados","s":[]},
+{"id":"salsa_soya","n":"Salsa soya","g":"Salsas y enlatados","s":["soja","sillao"]},
+{"id":"coco_leche","n":"Leche de coco","g":"Salsas y enlatados","s":["coco"]},
+{"id":"alcaparras","n":"Alcaparras","g":"Salsas y enlatados","s":[]},
+{"id":"sal","n":"Sal","g":"Despensa","s":[]},
+{"id":"aceite","n":"Aceite","g":"Despensa","s":[]},
+{"id":"pimienta","n":"Pimienta","g":"Despensa","s":[]},
+{"id":"azucar","n":"Azúcar","g":"Despensa","s":["azucar"]},
+{"id":"comino","n":"Comino","g":"Despensa","s":[]},
+{"id":"color","n":"Color o achiote","g":"Despensa","s":["achiote","color"]},
+{"id":"panela","n":"Panela","g":"Despensa","s":[]},
+{"id":"canela","n":"Canela","g":"Despensa","s":[]},
+{"id":"cubo_caldo","n":"Caldo en cubo","g":"Despensa","s":["caldo de gallina","maggi","ricostilla","cubito"]},
+{"id":"polvo_hornear","n":"Polvo de hornear","g":"Despensa","s":["royal","levadura en polvo"]}
+],
+"utensilios": [
+{"id":"horno","n":"Horno"},
+{"id":"licuadora","n":"Licuadora"}
+],
+"recetas": [
+{"id":"pericos","n":"Huevos pericos","m":["desayuno","cena"],"t":"huevo","d":1,"min":15,"p":2,"co":1,
+"i":[["huevo",4,"und"],["tomate",1,"und"],["cebolla_larga",1,"tallo"],["aceite",1,"cda"],["sal",null,"al gusto"],["harina_maiz",null,"para acompañar",1,"en arepa"]],
+"s":["Pica finamente el tomate y la cebolla larga.","Sofríe en un poco de aceite a fuego medio 3 a 4 minutos, hasta que el tomate suelte su jugo.","Bate los huevos con sal, agrégalos y revuelve suave hasta que cuajen pero sigan jugosos.","Sirve con arepa o pan."]},
+
+{"id":"calentado","n":"Calentado","m":["desayuno"],"t":"arroz","d":1,"min":15,"p":2,"co":1,
+"i":[["arroz",1.5,"taza",0,"cocido, del día anterior"],["frijol",1,"taza",0,"cocidos"],["huevo",2,"und"],["tomate",1,"und"],["cebolla_larga",1,"tallo"],["aceite",1,"cda"],["chorizo",1,"und",1],["aguacate",0.5,"und",1]],
+"s":["Haz un hogao: sofríe el tomate y la cebolla larga picados unos 5 minutos.","Agrega los fríjoles con un poco de su caldo y el arroz. Revuelve a fuego medio 5 a 7 minutos, hasta que esté bien caliente.","Mientras tanto fríe los huevos, y el chorizo si tienes.","Sirve el calentado con el huevo encima y aguacate al lado."]},
+
+{"id":"arepas","n":"Arepas de maíz","m":["desayuno","cena"],"t":"arepa","d":1,"min":20,"p":2,"co":1,
+"i":[["harina_maiz",1,"taza"],["sal",null,"una pizca"],["queso",0.5,"taza",1,"rallado"],["mantequilla",1,"cda",1]],
+"s":["En un tazón mezcla la harina con 1 taza de agua tibia y una pizca de sal.","Amasa 2 minutos hasta que no se pegue de las manos. Si está seca, agrega agua de a poquitos. Si quieres, añade queso rallado.","Forma 4 bolitas y aplánalas hasta 1 cm de grosor.","Ásalas en sartén o budare engrasado a fuego medio, 5 a 6 minutos por lado, hasta que suenen huecas al golpearlas.","Sirve con mantequilla o con lo que tengas."]},
+
+{"id":"arepa_aguacate","n":"Arepa con aguacate y huevo","m":["desayuno","cena"],"t":"arepa","d":1,"min":20,"p":2,"co":1,
+"i":[["harina_maiz",1,"taza"],["aguacate",1,"und"],["huevo",2,"und"],["limon",0.5,"und"],["sal",null,"al gusto"],["tomate",1,"und",1],["cilantro",1,"cda",1,"picado"]],
+"s":["Prepara 2 arepas grandes con la harina, 1 taza de agua tibia y sal, y ásalas.","Machaca el aguacate con el limón, sal y pimienta.","Haz los huevos como más te gusten: fritos, revueltos o tibios.","Cubre cada arepa con el aguacate, el huevo y tomate picado."]},
+
+{"id":"changua","n":"Changua","m":["desayuno"],"t":"sopa","d":1,"min":15,"p":2,"co":1,
+"i":[["leche",2,"taza"],["huevo",2,"und"],["cebolla_larga",1,"tallo"],["cilantro",1,"cda",0,"picado"],["sal",null,"al gusto"],["pan",2,"und",1,"calado o tostado"]],
+"s":["En una olla calienta la leche con 1 taza de agua, la cebolla larga picada y sal.","Cuando hierva, baja el fuego y casca los huevos uno por uno. Déjalos cocinar 3 a 4 minutos sin revolver.","Sirve con cilantro picado y pan calado en el fondo del plato."]},
+
+{"id":"caldo_costilla","n":"Caldo de costilla","m":["desayuno"],"t":"sopa","d":2,"min":45,"p":2,"co":1,
+"i":[["costilla_res",400,"g"],["papa",2,"und"],["cebolla_larga",1,"tallo"],["ajo",2,"diente"],["cilantro",1,"cda",0,"picado"],["sal",null,"al gusto"]],
+"s":["Pon la costilla en una olla con 5 tazas de agua, la cebolla larga entera, el ajo machacado y sal.","Cocina tapado a fuego medio 30 minutos (15 en olla a presión), retirando la espuma.","Agrega las papas peladas en trozos y cocina 15 minutos más, hasta que estén blandas.","Retira la cebolla, sirve y termina con cilantro picado."]},
+
+{"id":"tostadas_francesas","n":"Tostadas francesas","m":["desayuno"],"t":"dulce","d":1,"min":15,"p":2,
+"i":[["pan",4,"und",0,"tajado"],["huevo",2,"und"],["leche",0.5,"taza"],["canela",0.5,"cdta"],["azucar",1,"cda"],["mantequilla",1,"cda",1]],
+"s":["Bate los huevos con la leche, la canela y el azúcar.","Pasa cada tajada de pan por la mezcla sin dejarla empapar demasiado.","Dóralas en sartén con un poco de mantequilla o aceite, 2 minutos por lado.","Sirve con azúcar, miel o fruta."]},
+
+{"id":"avena","n":"Avena casera","m":["desayuno"],"t":"dulce","f":"vaso","d":1,"min":15,"p":2,"co":1,
+"i":[["avena",0.5,"taza"],["leche",2,"taza"],["canela",1,"cdta"],["panela",2,"cda",1,"rallada"],["azucar",2,"cda"]],
+"s":["Remoja la avena 5 minutos en 1 taza de agua.","Cocínala con la canela a fuego medio 5 minutos, revolviendo.","Agrega la leche y la panela o el azúcar. Cocina 5 minutos más sin dejar que se pegue.","Tómala caliente, o enfríala y licúala si te gusta fría."]},
+
+{"id":"tortilla_espanola","n":"Tortilla de papa","m":["desayuno","cena"],"t":"huevo","d":2,"min":35,"p":2,
+"i":[["papa",2,"und"],["huevo",4,"und"],["cebolla",0.5,"und"],["aceite",0.5,"taza"],["sal",null,"al gusto"]],
+"s":["Pela y corta las papas en láminas finas y la cebolla en tiras.","Fríelas a fuego bajo en bastante aceite unos 15 minutos, hasta que estén blandas pero no doradas. Escúrrelas.","Bate los huevos con sal, mézclalos con las papas y deja reposar 5 minutos.","Cuaja en sartén con poco aceite 4 minutos, voltéala con ayuda de un plato y cocina 3 minutos más."]},
+
+{"id":"omelette","n":"Omelette de champiñones y espinaca","m":["desayuno","cena"],"t":"huevo","d":1,"min":15,"p":2,
+"i":[["huevo",4,"und"],["champinones",100,"g"],["espinaca",1,"taza"],["sal",null,"al gusto"],["queso",2,"cda",1,"rallado"],["cebolla",0.25,"und",1]],
+"s":["Saltea los champiñones en tajadas 4 minutos. Agrega la espinaca hasta que se marchite y reserva.","Bate 2 huevos con sal por cada omelette.","Vierte en sartén caliente con poco aceite y cocina a fuego medio sin revolver.","Cuando esté casi cuajado, pon la mitad del relleno encima (y queso si quieres) y dóblalo."]},
+
+{"id":"patacones","n":"Patacones con hogao","m":["picar","almuerzo"],"t":"acomp","d":1,"min":25,"p":2,"co":1,
+"i":[["platano_verde",2,"und"],["tomate",2,"und"],["cebolla_larga",2,"tallo"],["aceite",1,"taza",0,"para freír"],["sal",null,"al gusto"],["ajo",1,"diente",1]],
+"s":["Pela los plátanos y córtalos en trozos de 4 cm.","Fríelos en aceite a fuego medio 5 minutos, sácalos y aplástalos con un plato o una tostonera.","Fríelos otra vez hasta que estén dorados y crocantes. Sala al gusto.","Para el hogao, sofríe el tomate y la cebolla larga picados con sal y comino unos 10 minutos, hasta que espese."]},
+
+{"id":"pancakes_banano","n":"Pancakes de banano y avena","m":["desayuno"],"t":"dulce","d":1,"min":20,"p":2,
+"i":[["banano",2,"und",0,"maduros"],["avena",1,"taza"],["huevo",2,"und"],["canela",0.5,"cdta",1]],
+"s":["Machaca los bananos con un tenedor y mézclalos con los huevos.","Agrega la avena (mejor si la mueles un poco) y la canela. Deja reposar 5 minutos.","Cocina porciones pequeñas en sartén engrasado a fuego medio-bajo, 2 a 3 minutos por lado.","Sirve con fruta o miel. No llevan leche."]},
+
+{"id":"ajiaco","n":"Ajiaco santafereño","m":["almuerzo"],"t":"sopa","d":2,"min":75,"p":4,"co":1,
+"i":[["pollo",600,"g"],["papa",3,"und"],["papa_criolla",500,"g"],["mazorca",2,"und"],["guascas",2,"cda",0,"secas"],["cebolla_larga",2,"tallo"],["ajo",2,"diente"],["sal",null,"al gusto"],["crema",4,"cda",1],["alcaparras",2,"cda",1],["aguacate",1,"und",1]],
+"s":["Cocina el pollo con 8 tazas de agua, la cebolla larga, el ajo y sal durante 30 minutos. Saca el pollo y desmécalo.","Agrega al caldo la papa sabanera en tajadas y la mazorca en trozos. Cocina 20 minutos.","Añade la papa criolla y las guascas. Cocina 20 a 25 minutos más, revolviendo de vez en cuando, hasta que la papa se deshaga y espese.","Vuelve el pollo a la olla. Sirve con crema, alcaparras y aguacate al lado."]},
+
+{"id":"sancocho","n":"Sancocho de pollo","m":["almuerzo"],"t":"sopa","d":2,"min":70,"p":4,"co":1,
+"i":[["pollo",800,"g",0,"en presas"],["papa",3,"und"],["yuca",300,"g"],["platano_verde",1,"und"],["mazorca",2,"und"],["cebolla_larga",2,"tallo"],["ajo",3,"diente"],["cilantro",3,"cda",0,"picado"],["sal",null,"al gusto"],["cubo_caldo",1,"und",1]],
+"s":["Pon el pollo en una olla grande con 10 tazas de agua, la cebolla larga, el ajo y sal. Cocina 20 minutos.","Agrega el plátano verde partido con la mano (así espesa el caldo) y la mazorca en trozos. Cocina 15 minutos.","Añade la yuca y la papa en trozos y cocina 25 minutos más, hasta que todo esté blando.","Termina con cilantro picado. Sirve con arroz y aguacate."]},
+
+{"id":"sudado_pollo","n":"Sudado de pollo","m":["almuerzo","cena"],"t":"pollo","f":"tazon","d":1,"min":45,"p":2,"co":1,
+"i":[["pollo",500,"g",0,"en presas"],["papa",2,"und"],["tomate",2,"und"],["cebolla",1,"und"],["ajo",2,"diente"],["cilantro",1,"cda",0,"picado"],["comino",null,"una pizca"],["color",null,"una pizca"],["sal",null,"al gusto"],["pimenton",0.5,"und",1]],
+"s":["Sazona el pollo con sal, comino, color y ajo machacado. Dóralo en una olla con poco aceite.","Agrega la cebolla y el tomate picados (y el pimentón si tienes). Sofríe 5 minutos.","Añade las papas en mitades y 1 taza de agua. Tapa y cocina a fuego medio-bajo 25 minutos.","Destapa, prueba la sal y espolvorea cilantro. Sirve con arroz blanco."]},
+
+{"id":"arroz_pollo","n":"Arroz con pollo","m":["almuerzo"],"t":"arroz","d":2,"min":50,"p":4,"co":1,
+"i":[["arroz",2,"taza"],["pollo",500,"g"],["zanahoria",1,"und"],["arveja",0.5,"taza"],["habichuela",0.5,"taza"],["pimenton",0.5,"und"],["cebolla",1,"und"],["ajo",2,"diente"],["color",1,"cdta"],["sal",null,"al gusto"],["cubo_caldo",1,"und",1]],
+"s":["Cocina el pollo en 4 tazas de agua con sal, ajo y un pedazo de cebolla durante 25 minutos. Desmécalo y guarda el caldo.","Sofríe la cebolla, el pimentón y el ajo picados. Agrega la zanahoria, la arveja y la habichuela en cubitos y cocina 5 minutos.","Añade el arroz, el color y el pollo. Revuelve 2 minutos y vierte 4 tazas del caldo caliente.","Cocina destapado a fuego medio hasta que se seque el líquido. Luego tapa y deja a fuego bajo 15 minutos."]},
+
+{"id":"frijoles","n":"Fríjoles rojos","m":["almuerzo"],"t":"granos","d":2,"min":120,"p":4,"co":1,
+"i":[["frijol",500,"g",0,"secos"],["platano_verde",1,"und"],["zanahoria",1,"und"],["tomate",2,"und"],["cebolla_larga",2,"tallo"],["ajo",2,"diente"],["comino",null,"una pizca"],["color",null,"una pizca"],["sal",null,"al gusto"],["tocino",150,"g",1]],
+"s":["Deja los fríjoles en remojo toda la noche y escúrrelos.","Cocínalos en agua abundante, sin sal, con la zanahoria entera: 1½ a 2 horas en olla normal o 35 a 40 minutos en olla a presión.","Prepara un hogao con tomate, cebolla larga, ajo, comino y color (y el tocino picado si tienes).","Agrega el hogao, la sal y el plátano verde en trocitos. Aplasta la zanahoria y cocina 20 minutos más, hasta que espese."]},
+
+{"id":"lentejas","n":"Lentejas guisadas","m":["almuerzo","cena"],"t":"granos","d":1,"min":40,"p":4,"co":1,
+"i":[["lenteja",250,"g"],["papa",2,"und"],["zanahoria",1,"und"],["tomate",1,"und"],["cebolla_larga",1,"tallo"],["ajo",2,"diente"],["comino",null,"una pizca"],["color",null,"una pizca"],["sal",null,"al gusto"],["chorizo",1,"und",1]],
+"s":["Lava las lentejas. No hace falta remojarlas.","Haz un hogao con tomate, cebolla larga, ajo, comino y color.","Pon las lentejas con 5 tazas de agua, el hogao, la zanahoria y la papa en cubos. Cocina 30 minutos a fuego medio.","Sala al final. Sirve con arroz, aguacate o maduro."]},
+
+{"id":"bistec_caballo","n":"Bistec a caballo","m":["almuerzo"],"t":"res","d":1,"min":30,"p":2,"co":1,
+"i":[["carne_res",400,"g",0,"en bistecs"],["tomate",2,"und"],["cebolla",1,"und"],["ajo",2,"diente"],["comino",null,"una pizca"],["sal",null,"al gusto"],["huevo",2,"und",1]],
+"s":["Sazona la carne con sal, pimienta, comino y ajo machacado. Déjala 10 minutos.","Dórala en sartén bien caliente 2 a 3 minutos por lado y resérvala.","En el mismo sartén sofríe la cebolla en aros y el tomate en tajadas 5 minutos. Vuelve la carne con ½ taza de agua y cocina tapado 10 minutos.","Sirve con un huevo frito encima, arroz y papa."]},
+
+{"id":"carne_molida_papa","n":"Carne molida con papa","m":["almuerzo","cena"],"t":"res","d":1,"min":35,"p":2,"co":1,
+"i":[["carne_molida",300,"g"],["papa",2,"und"],["tomate",1,"und"],["cebolla",0.5,"und"],["pimenton",0.5,"und"],["ajo",1,"diente"],["comino",null,"una pizca"],["color",null,"una pizca"],["sal",null,"al gusto"],["arveja",0.5,"taza",1]],
+"s":["Sofríe la cebolla, el pimentón y el ajo picados durante 3 minutos.","Agrega la carne molida y desmenúzala mientras se dora, unos 5 minutos.","Añade el tomate picado, la papa en cubitos pequeños, comino, color, sal y ½ taza de agua.","Tapa y cocina 15 a 20 minutos a fuego bajo, hasta que la papa esté blanda."]},
+
+{"id":"pollo_plancha","n":"Pollo a la plancha con ensalada","m":["almuerzo","cena"],"t":"pollo","d":1,"min":25,"p":2,
+"i":[["pollo",400,"g",0,"pechuga"],["limon",1,"und"],["ajo",1,"diente"],["lechuga",0.5,"und"],["tomate",1,"und"],["pepino",1,"und"],["sal",null,"al gusto"],["aguacate",0.5,"und",1]],
+"s":["Abre las pechugas en filetes delgados y adóbalas con limón, ajo, sal y pimienta durante 10 minutos.","Cocínalas en sartén caliente con poco aceite, 4 minutos por lado, sin moverlas mucho.","Corta la lechuga, el tomate y el pepino. Aliña con limón, aceite y sal.","Sirve el pollo en tiras sobre la ensalada."]},
+
+{"id":"pescado_frito","n":"Pescado frito con patacón","m":["almuerzo"],"t":"pescado","d":2,"min":40,"p":2,"co":1,
+"i":[["pescado",2,"und",0,"mojarras o filetes"],["limon",2,"und"],["harina_trigo",0.5,"taza"],["ajo",2,"diente"],["platano_verde",2,"und"],["aceite",1.5,"taza",0,"para freír"],["sal",null,"al gusto"],["lechuga",null,"para acompañar",1],["tomate",1,"und",1]],
+"s":["Lava el pescado, hazle cortes diagonales y adóbalo con limón, ajo, sal y pimienta durante 15 minutos.","Pásalo por harina y sacude el exceso.","Fríelo en aceite caliente abundante 5 a 7 minutos por lado, hasta que esté dorado y crocante.","Prepara patacones con el plátano y sirve con limón y ensalada."]},
+
+{"id":"arroz_coco","n":"Arroz con coco","m":["almuerzo"],"t":"arroz","d":2,"min":40,"p":4,"co":1,
+"i":[["arroz",2,"taza"],["coco_leche",1,"lata"],["panela",2,"cda",0,"rallada"],["sal",null,"al gusto"]],
+"s":["Pon la leche de coco con la panela en una olla a fuego medio. Revuelve 10 a 15 minutos, hasta que se oscurezca y suelte su aceite.","Agrega 2 tazas de agua y sal. Cuando hierva, añade el arroz.","Cocina destapado hasta que se seque el líquido. Luego tapa y deja a fuego bajo 15 minutos.","Va muy bien con pescado frito y patacón."]},
+
+{"id":"pescado_coco","n":"Pescado en salsa de coco","m":["almuerzo","cena"],"t":"pescado","f":"tazon","d":2,"min":35,"p":2,"co":1,
+"i":[["pescado",400,"g",0,"filetes"],["coco_leche",1,"lata"],["tomate",2,"und"],["cebolla",1,"und"],["pimenton",1,"und"],["ajo",2,"diente"],["cilantro",2,"cda",0,"picado"],["limon",1,"und"],["sal",null,"al gusto"]],
+"s":["Adoba los filetes con limón, sal y ajo.","Sofríe la cebolla, el pimentón y el tomate picados durante 6 minutos.","Agrega la leche de coco, sal y una pizca de comino. Cocina 5 minutos a fuego bajo.","Pon el pescado en la salsa, tapa y cocina 8 a 10 minutos sin revolver. Termina con cilantro."]},
+
+{"id":"sopa_verduras","n":"Sopa de verduras","m":["almuerzo","cena"],"t":"sopa","d":1,"min":40,"p":4,
+"i":[["papa",2,"und"],["zanahoria",1,"und"],["habichuela",0.5,"taza"],["arveja",0.5,"taza"],["ahuyama",200,"g"],["cebolla_larga",1,"tallo"],["ajo",2,"diente"],["cilantro",2,"cda",0,"picado"],["sal",null,"al gusto"],["cubo_caldo",1,"und",1]],
+"s":["Sofríe la cebolla larga y el ajo picados en una olla grande durante 3 minutos.","Agrega 6 tazas de agua y la ahuyama en cubos. Cocina 10 minutos.","Añade la papa, la zanahoria, la habichuela y la arveja picadas, con sal y comino. Cocina 20 minutos.","Termina con cilantro. La ahuyama se deshace y le da cuerpo a la sopa."]},
+
+{"id":"crema_ahuyama","n":"Crema de ahuyama","m":["almuerzo","cena"],"t":"sopa","d":1,"min":35,"p":2,"u":["licuadora"],
+"i":[["ahuyama",500,"g"],["papa",1,"und"],["cebolla",0.5,"und"],["ajo",1,"diente"],["sal",null,"al gusto"],["leche",0.5,"taza",1]],
+"s":["Sofríe la cebolla y el ajo picados durante 3 minutos.","Agrega la ahuyama y la papa en cubos con 3 tazas de agua. Cocina 20 minutos, hasta que estén blandas.","Licúa todo con cuidado (por tandas si está muy caliente) y devuélvelo a la olla.","Ajusta sal y pimienta. Si la quieres más cremosa, agrega leche."]},
+
+{"id":"sopa_pasta","n":"Sopa de pasta con pollo","m":["almuerzo","cena"],"t":"sopa","d":1,"min":35,"p":4,
+"i":[["pollo",300,"g"],["pasta",100,"g",0,"fideos o conchitas"],["papa",2,"und"],["zanahoria",1,"und"],["cebolla_larga",1,"tallo"],["ajo",1,"diente"],["cilantro",1,"cda",0,"picado"],["sal",null,"al gusto"]],
+"s":["Cocina el pollo con 6 tazas de agua, la cebolla larga, el ajo y sal durante 20 minutos. Desmécalo.","Agrega la papa y la zanahoria en cubos al caldo y cocina 10 minutos.","Añade la pasta y cocina 8 a 10 minutos.","Vuelve el pollo a la olla y sirve con cilantro."]},
+
+{"id":"pasta_tomate","n":"Pasta en salsa de tomate","m":["almuerzo","cena"],"t":"pasta","d":1,"min":25,"p":2,
+"i":[["pasta",200,"g"],["tomate",4,"und",0,"bien maduros"],["ajo",2,"diente"],["cebolla",0.5,"und"],["aceite",2,"cda"],["sal",null,"al gusto"],["parmesano",2,"cda",1]],
+"s":["Cocina la pasta en agua con sal según el tiempo del paquete.","Sofríe la cebolla y el ajo picados en aceite durante 3 minutos.","Agrega los tomates picados finos o rallados, sal, pimienta y una pizca de azúcar. Cocina 12 minutos, hasta que espese.","Mezcla con la pasta escurrida."]},
+
+{"id":"pasta_atun","n":"Pasta con atún","m":["almuerzo","cena"],"t":"pasta","d":1,"min":20,"p":2,
+"i":[["pasta",200,"g"],["atun",1,"lata"],["tomate",2,"und"],["cebolla",0.5,"und"],["ajo",1,"diente"],["sal",null,"al gusto"],["limon",0.5,"und",1]],
+"s":["Cocina la pasta en agua con sal.","Sofríe la cebolla y el ajo, agrega el tomate picado y cocina 8 minutos.","Añade el atún escurrido, sal y pimienta. Calienta 2 minutos.","Mezcla con la pasta. Unas gotas de limón al final le quedan bien."]},
+
+{"id":"pasta_pollo_champinones","n":"Pasta con pollo y champiñones","m":["cena","almuerzo"],"t":"pasta","d":2,"min":30,"p":2,
+"i":[["pasta",200,"g"],["pollo",250,"g"],["champinones",150,"g"],["crema",0.5,"taza"],["cebolla",0.5,"und"],["ajo",2,"diente"],["sal",null,"al gusto"]],
+"s":["Cocina la pasta en agua con sal.","Dora el pollo en cubos con sal y pimienta y resérvalo.","Sofríe la cebolla, el ajo y los champiñones 5 minutos. Agrega la crema y cocina 3 minutos a fuego bajo.","Vuelve el pollo y mezcla con la pasta. Para evitar la lactosa, cambia la crema por leche de coco o crema deslactosada."]},
+
+{"id":"arroz_chino","n":"Arroz chino a la colombiana","m":["almuerzo","cena"],"t":"arroz","d":2,"min":40,"p":2,"co":1,
+"i":[["arroz",2,"taza",0,"cocido y frío"],["pollo",200,"g"],["salchicha",2,"und"],["huevo",2,"und"],["zanahoria",1,"und"],["habichuela",0.5,"taza"],["cebolla_larga",2,"tallo"],["salsa_soya",3,"cda"],["cerdo",150,"g",1],["camarones",100,"g",1]],
+"s":["Pica todo en cubitos pequeños: pollo, cerdo, salchicha, zanahoria y habichuela.","En un sartén grande bien caliente saltea las carnes 5 minutos. Agrega las verduras y cocina 3 minutos.","Corre todo a un lado, revuelve los huevos en el espacio libre y luego mézclalos.","Agrega el arroz frío y la salsa soya. Saltea 5 minutos a fuego alto y termina con cebolla larga picada."]},
+
+{"id":"arroz_huevo_maduro","n":"Arroz, huevo y maduro","m":["almuerzo","cena"],"t":"huevo","d":1,"min":30,"p":2,"co":1,
+"i":[["arroz",1,"taza"],["huevo",2,"und"],["platano_maduro",1,"und"],["aceite",3,"cda"],["sal",null,"al gusto"],["ajo",1,"diente",1],["aguacate",0.5,"und",1]],
+"s":["Cocina el arroz: sofríelo 1 minuto en aceite (con ajo si tienes), agrega 2 tazas de agua y sal. Cuando se seque, tapa y deja a fuego bajo 15 minutos.","Corta el maduro en tajadas diagonales y fríelas hasta que doren.","Fríe los huevos.","Sirve todo junto, con aguacate si tienes."]},
+
+{"id":"maduro_queso","n":"Maduro con queso","m":["picar","cena"],"t":"acomp","d":1,"min":20,"p":2,"co":1,
+"i":[["platano_maduro",2,"und"],["queso",100,"g"],["mantequilla",1,"cda",1]],
+"s":["Pela los maduros y hazles un corte a lo largo sin partirlos del todo.","Dóralos en sartén tapado con poco aceite o mantequilla, a fuego medio-bajo, 12 a 15 minutos, volteándolos.","Rellénalos con el queso y tapa 2 minutos para que se derrita."]},
+
+{"id":"chuletas","n":"Chuletas de cerdo apanadas","m":["almuerzo"],"t":"cerdo","d":2,"min":30,"p":2,"co":1,
+"i":[["cerdo",400,"g",0,"chuletas o filetes"],["huevo",1,"und"],["harina_trigo",0.5,"taza"],["limon",1,"und"],["ajo",1,"diente"],["aceite",1,"taza",0,"para freír"],["sal",null,"al gusto"]],
+"s":["Adoba la carne con ajo, limón, sal y pimienta. Golpéala para que quede delgada.","Pásala por harina, luego por huevo batido y otra vez por harina.","Fríe en aceite a fuego medio, 4 minutos por lado, hasta que dore.","Sirve con limón, arroz y ensalada."]},
+
+{"id":"costillas_horno","n":"Costillas de cerdo al horno","m":["almuerzo"],"t":"cerdo","d":2,"min":90,"p":2,"u":["horno"],
+"i":[["costilla_cerdo",800,"g"],["salsa_tomate",4,"cda"],["panela",2,"cda",0,"rallada"],["ajo",3,"diente"],["limon",1,"und"],["comino",null,"una pizca"],["sal",null,"al gusto"],["salsa_soya",1,"cda",1]],
+"s":["Adoba las costillas con ajo, sal, pimienta, comino y limón. Mejor si las dejas 1 hora.","Hornéalas tapadas con papel aluminio a 180 °C durante 60 minutos.","Mezcla la salsa de tomate, la panela y la salsa soya. Pinta las costillas con esta mezcla.","Hornea destapadas 20 minutos más, pintándolas una o dos veces, hasta que caramelicen."]},
+
+{"id":"pollo_horno","n":"Pollo al horno con papas","m":["almuerzo","cena"],"t":"pollo","d":1,"min":60,"p":2,"u":["horno"],
+"i":[["pollo",700,"g",0,"en presas"],["papa",4,"und"],["ajo",3,"diente"],["limon",1,"und"],["aceite",3,"cda"],["comino",null,"una pizca"],["sal",null,"al gusto"],["cebolla",1,"und",1]],
+"s":["Adoba el pollo con ajo machacado, limón, sal, pimienta, comino y un chorrito de aceite.","Ponlo en una bandeja con las papas en mitades y la cebolla en cascos, todo con sal y aceite.","Hornea a 200 °C durante 45 a 50 minutos, volteando a la mitad, hasta que la piel esté dorada."]},
+
+{"id":"albondigas","n":"Albóndigas en salsa de tomate","m":["almuerzo","cena"],"t":"res","f":"tazon","d":2,"min":45,"p":4,
+"i":[["carne_molida",500,"g"],["huevo",1,"und"],["harina_trigo",3,"cda"],["tomate",4,"und"],["cebolla",1,"und"],["ajo",2,"diente"],["comino",null,"una pizca"],["sal",null,"al gusto"]],
+"s":["Mezcla la carne con el huevo, la harina, la mitad de la cebolla picada fina, ajo, sal, pimienta y comino.","Forma bolitas del tamaño de una nuez grande, dóralas en sartén y resérvalas.","Sofríe el resto de la cebolla, agrega el tomate rallado o picado y cocina 10 minutos.","Pon las albóndigas en la salsa con ½ taza de agua y cocina tapado 15 minutos. Sirve con arroz o pasta."]},
+
+{"id":"hamburguesas","n":"Hamburguesas caseras","m":["cena"],"t":"res","d":1,"min":30,"p":2,
+"i":[["carne_molida",300,"g"],["pan",2,"und",0,"de hamburguesa"],["lechuga",2,"hoja"],["tomate",1,"und"],["cebolla",0.5,"und"],["sal",null,"al gusto"],["queso",2,"tajada",1],["salsa_tomate",null,"al gusto",1],["mayonesa",null,"al gusto",1]],
+"s":["Mezcla la carne con sal, pimienta y un poco de cebolla rallada. Forma 2 discos de 1,5 cm, un poco más anchos que el pan porque se encogen.","Cocínalos en sartén bien caliente 4 minutos por lado sin aplastarlos. Si usas queso, ponlo el último minuto y tapa.","Tuesta el pan y arma la hamburguesa con lechuga, tomate, cebolla y salsas."]},
+
+{"id":"sandwich_pollo","n":"Sándwich de pollo","m":["cena"],"t":"pollo","d":1,"min":20,"p":2,
+"i":[["pan",4,"und",0,"tajado"],["pollo",200,"g",0,"cocido o sobrante"],["lechuga",2,"hoja"],["tomate",1,"und"],["sal",null,"al gusto"],["mayonesa",2,"cda",1],["aguacate",0.5,"und",1]],
+"s":["Si el pollo está crudo, cocínalo 20 minutos en agua con sal y desméchalo.","Mezcla el pollo con mayonesa o aguacate machacado, sal y pimienta.","Tuesta el pan y arma con lechuga y tomate en tajadas."]},
+
+{"id":"ensalada_atun","n":"Ensalada de atún","m":["cena","almuerzo"],"t":"pescado","d":1,"min":15,"p":2,
+"i":[["atun",1,"lata"],["lechuga",0.5,"und"],["tomate",1,"und"],["pepino",1,"und"],["limon",1,"und"],["sal",null,"al gusto"],["mazorca",0.5,"taza",1,"desgranada"],["cebolla",0.25,"und",1],["aguacate",0.5,"und",1]],
+"s":["Lava y corta la lechuga, el tomate, el pepino y la cebolla.","Escurre el atún.","Mezcla todo y aliña con limón, aceite, sal y pimienta."]},
+
+{"id":"ensalada_aguacate","n":"Ensalada de aguacate y tomate","m":["almuerzo","cena","picar"],"t":"acomp","d":1,"min":10,"p":2,"co":1,
+"i":[["aguacate",1,"und"],["tomate",2,"und"],["cebolla",0.5,"und"],["limon",1,"und"],["sal",null,"al gusto"],["cilantro",1,"cda",1,"picado"]],
+"s":["Corta el aguacate y el tomate en cubos y la cebolla en plumas finas.","Aliña con limón, sal y un chorrito de aceite. Agrega cilantro si quieres.","Sirve enseguida para que el aguacate no se oscurezca."]},
+
+{"id":"salchipapas","n":"Salchipapas","m":["picar","cena"],"t":"acomp","d":1,"min":30,"p":2,"co":1,
+"i":[["papa",3,"und"],["salchicha",4,"und"],["aceite",1.5,"taza",0,"para freír"],["sal",null,"al gusto"],["salsa_tomate",null,"al gusto",1],["mayonesa",null,"al gusto",1]],
+"s":["Corta las papas en bastones, lávalas y sécalas muy bien con un trapo.","Fríelas en aceite a fuego medio 8 minutos. Sácalas, sube el fuego y fríelas otra vez 3 minutos para que queden crocantes.","Corta las salchichas en rodajas y fríelas 3 minutos.","Mezcla, sala y sirve con las salsas."]},
+
+{"id":"empanadas","n":"Empanadas de pipián y carne","m":["picar"],"t":"arepa","d":3,"min":90,"p":4,"co":1,
+"i":[["harina_maiz",2,"taza"],["papa",3,"und"],["carne_molida",250,"g"],["tomate",1,"und"],["cebolla_larga",2,"tallo"],["ajo",1,"diente"],["color",1,"cdta"],["comino",null,"una pizca"],["aceite",2,"taza",0,"para freír"],["sal",null,"al gusto"]],
+"s":["Cocina las papas peladas en agua con sal y macháquelas dejando algunos trocitos.","Sofríe la carne con un hogao de tomate, cebolla larga, ajo, comino y color durante 10 minutos. Mézclala con la papa.","Para la masa, mezcla la harina con 2 tazas de agua tibia, sal y una cucharadita de color. Amasa hasta que esté suave.","Pon una bolita de masa entre dos plásticos y aplánala bien delgada. Rellena, dobla y corta el borde con un plato. Sella bien.","Fríe en aceite caliente abundante hasta que doren. Sirve con ají y limón."]},
+
+{"id":"papas_chorreadas","n":"Papas chorreadas","m":["almuerzo","cena"],"t":"acomp","d":1,"min":35,"p":2,"co":1,
+"i":[["papa",4,"und"],["tomate",2,"und"],["cebolla_larga",2,"tallo"],["queso",100,"g"],["comino",null,"una pizca"],["sal",null,"al gusto"],["crema",0.25,"taza",1]],
+"s":["Cocina las papas con cáscara en agua con sal durante 20 a 25 minutos.","Sofríe el tomate y la cebolla larga picados con sal y comino durante 8 minutos.","Agrega el queso desmenuzado (y la crema si tienes) y revuelve hasta que se derrita.","Parte las papas y báñalas con la salsa."]},
+
+{"id":"camarones_ajillo","n":"Camarones al ajillo","m":["cena","almuerzo"],"t":"pescado","f":"sarten","d":1,"min":15,"p":2,
+"i":[["camarones",300,"g"],["ajo",4,"diente"],["limon",1,"und"],["aceite",3,"cda"],["sal",null,"al gusto"],["mantequilla",1,"cda",1],["arroz",1,"taza",1,"para acompañar"]],
+"s":["Pela y limpia los camarones y sécalos.","Calienta el aceite con el ajo en láminas a fuego bajo durante 2 minutos, sin dejar que se queme.","Sube el fuego, agrega los camarones con sal y pimienta y saltea 2 a 3 minutos, hasta que estén rosados.","Termina con limón. Sirve con arroz o pan."]},
+
+{"id":"ensalada_garbanzo","n":"Ensalada de garbanzos","m":["almuerzo","cena"],"t":"granos","f":"plato","d":1,"min":15,"p":2,
+"i":[["garbanzo",1.5,"taza",0,"cocidos"],["tomate",1,"und"],["pepino",1,"und"],["cebolla",0.25,"und"],["limon",1,"und"],["sal",null,"al gusto"],["aguacate",0.5,"und",1],["atun",1,"lata",1]],
+"s":["Escurre y enjuaga los garbanzos. Si son secos, remójalos toda la noche y cocínalos 1 hora.","Pica el tomate, el pepino y la cebolla en cubos pequeños.","Mezcla todo con limón, aceite, sal y pimienta. Deja reposar 10 minutos antes de servir."]},
+
+{"id":"pollo_brocoli","n":"Pollo salteado con brócoli","m":["cena","almuerzo"],"t":"pollo","f":"sarten","d":1,"min":25,"p":2,
+"i":[["pollo",300,"g"],["brocoli",1,"und"],["salsa_soya",3,"cda"],["ajo",2,"diente"],["zanahoria",1,"und",1],["arroz",1,"taza",1,"para acompañar"]],
+"s":["Corta el pollo en tiras y el brócoli en arbolitos.","Saltea el pollo en sartén bien caliente 5 minutos y resérvalo.","Saltea el brócoli y la zanahoria 4 minutos con un chorrito de agua para que se ablanden.","Vuelve el pollo, agrega el ajo y la salsa soya y mezcla 1 minuto. Sirve con arroz."]},
+
+{"id":"arepizza","n":"Arepizza","m":["cena","picar"],"t":"arepa","d":1,"min":25,"p":2,"co":1,
+"i":[["harina_maiz",1,"taza"],["salsa_tomate",4,"cda"],["mozzarella",1,"taza",0,"rallado"],["sal",null,"una pizca"],["jamon",4,"tajada",1],["champinones",50,"g",1],["tomate",1,"und",1]],
+"s":["Haz 2 arepas grandes y delgadas y ásalas por ambos lados.","Úntalas con salsa de tomate y pon encima el queso y el jamón.","Vuelve a ponerlas en el sartén a fuego bajo y tápalo 5 minutos, hasta que el queso se derrita."]},
+
+{"id":"arroz_leche","n":"Arroz con leche","m":["picar"],"t":"dulce","d":1,"min":50,"p":4,"co":1,
+"i":[["arroz",0.5,"taza"],["leche",4,"taza"],["canela",1,"astilla"],["azucar",0.5,"taza"]],
+"s":["Cocina el arroz con 2 tazas de agua y la canela durante 15 minutos, hasta que se ablande.","Agrega la leche y cocina a fuego bajo 25 a 30 minutos, revolviendo seguido para que no se pegue.","Añade el azúcar cuando esté espeso y cremoso. Cocina 5 minutos más.","Sirve tibio o frío con canela en polvo."]},
+
+{"id":"torta_banano","n":"Torta de banano","m":["picar","desayuno"],"t":"dulce","f":"plato","d":2,"min":60,"p":6,"u":["horno"],
+"i":[["banano",3,"und",0,"bien maduros"],["harina_trigo",1.5,"taza"],["huevo",2,"und"],["aceite",0.5,"taza"],["azucar",0.75,"taza"],["polvo_hornear",1,"cdta"],["canela",1,"cdta"]],
+"s":["Precalienta el horno a 180 °C y engrasa un molde.","Machaca los bananos y mézclalos con los huevos, el aceite y el azúcar.","Agrega la harina, el polvo de hornear, la canela y una pizca de sal. Mezcla solo hasta integrar.","Hornea 40 a 45 minutos, hasta que un palillo salga limpio. No lleva lácteos."]},
+
+{"id":"ensalada_repollo","n":"Ensalada de repollo y zanahoria","m":["almuerzo","cena"],"t":"acomp","d":1,"min":15,"p":4,"co":1,
+"i":[["repollo",0.25,"und"],["zanahoria",1,"und"],["limon",1,"und"],["sal",null,"al gusto"],["mayonesa",2,"cda",1]],
+"s":["Ralla o corta muy fino el repollo y la zanahoria.","Aliña con limón, sal y un poco de azúcar. Deja reposar 10 minutos.","Agrega mayonesa si la quieres más cremosa."]},
+
+{"id":"sobrebarriga","n":"Sobrebarriga en salsa criolla","m":["almuerzo"],"t":"res","d":3,"min":150,"p":4,"co":1,
+"i":[["carne_res",800,"g",0,"sobrebarriga"],["tomate",3,"und"],["cebolla_larga",2,"tallo"],["cebolla",1,"und"],["ajo",3,"diente"],["comino",null,"una pizca"],["color",null,"una pizca"],["sal",null,"al gusto"],["cubo_caldo",1,"und",1]],
+"s":["Cocina la sobrebarriga entera en agua con la cebolla larga, el ajo y sal: 2 horas en olla normal o 45 minutos en olla a presión, hasta que esté blanda.","Prepara la salsa criolla: sofríe la cebolla, el tomate y el ajo picados con comino y color durante 10 minutos. Agrega 1 taza del caldo.","Pon la carne en la salsa y cocina 15 minutos por cada lado.","Córtala en tajadas contra la fibra. Sirve con papa salada y arroz."]},
+
+{"id":"carne_desmechada","n":"Carne desmechada","m":["almuerzo","cena"],"t":"res","d":2,"min":90,"p":4,"co":1,
+"i":[["carne_res",600,"g",0,"falda o posta"],["tomate",3,"und"],["cebolla_larga",2,"tallo"],["cebolla",1,"und"],["pimenton",1,"und"],["ajo",3,"diente"],["comino",null,"una pizca"],["color",null,"una pizca"],["sal",null,"al gusto"]],
+"s":["Cocina la carne en agua con sal, ajo y la cebolla larga durante 1½ horas (40 minutos en olla a presión), hasta que esté muy blanda.","Déjala entibiar y desméchala con dos tenedores.","Sofríe la cebolla, el pimentón, el tomate y el ajo con comino y color durante 10 minutos.","Agrega la carne con un poco del caldo y cocina 10 minutos, hasta que se seque. Va muy bien con arepa, arroz o en calentado."]}
+]
+}
